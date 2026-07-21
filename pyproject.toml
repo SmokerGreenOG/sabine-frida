@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sabine-frida"
+version = "1.0.0"
+description = "Sabine Core — Dynamic instrumentation (frida wrapper). Runtime app analysis."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "SmokerGreenOG"}]
+keywords = ["frida", "instrumentation", "runtime", "android", "reverse-engineering"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[tool.setuptools.packages.find]
+include = ["sabine_frida*"]
